@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Premium Luxury Lifestyle</title>
+
+    <!-- Fonts: Playfair Display for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <button class="menu-toggle" aria-label="Menu" id="mobile-menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+                <div class="nav-links desktop-only">
+                    <a href="#collections">Collections</a>
+                    <a href="#about">Heritage</a>
+                    <a href="#journal">Journal</a>
+                </div>
+            </div>
+
+            <div class="nav-center">
+                <a href="#" class="logo">AURA</a>
+            </div>
+
+            <div class="nav-right">
+                <a href="#" class="icon-link" aria-label="Search"><i data-lucide="search"></i></a>
+                <a href="#" class="icon-link desktop-only" aria-label="Account"><i data-lucide="user"></i></a>
+                <a href="#" class="icon-link cart-link" aria-label="Cart">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-count">2</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu" id="mobile-menu">
+            <div class="mobile-menu-header">
+                <span class="logo">AURA</span>
+                <button class="close-menu" id="close-menu-btn" aria-label="Close menu">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="mobile-nav-links">
+                <a href="#collections">Collections</a>
+                <a href="#new-arrivals">New Arrivals</a>
+                <a href="#about">Heritage</a>
+                <a href="#journal">Journal</a>
+                <a href="#account">Account</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <!-- Replacing with generated image later via AI or a high quality unsplash -->
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop"
+                alt="Luxury Fashion Presentation" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-subtitle fade-up">THE NEW COLLECTION</span>
+            <h1 class="hero-title fade-up delay-1">Elegance Redefined.</h1>
+            <p class="hero-text fade-up delay-2">Discover the essence of modern luxury with our meticulously crafted
+                pieces, designed for the sophisticated soul.</p>
+            <div class="hero-actions fade-up delay-3">
+                <a href="#collections" class="btn btn-primary">Discover</a>
+                <a href="#about" class="btn btn-outline-light">Our Heritage</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories section-padding" id="collections">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Curated Collections</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="category-grid">
+                <a href="#" class="category-card reveal border-light">
+                    <div class="category-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=2000&auto=format&fit=crop"
+                            alt="Fine Jewelry" loading="lazy">
+                    </div>
+                    <div class="category-info">
+                        <h3>Fine Jewelry</h3>
+                        <span class="cta-text">Shop Now <i data-lucide="arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <a href="#" class="category-card reveal delay-1">
+                    <div class="category-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=2012&auto=format&fit=crop"
+                            alt="Leather Goods" loading="lazy">
+                    </div>
+                    <div class="category-info">
+                        <h3>Leather Goods</h3>
+                        <span class="cta-text">Shop Now <i data-lucide="arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <a href="#" class="category-card reveal delay-2">
+                    <div class="category-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=2000&auto=format&fit=crop"
+                            alt="Timepieces" loading="lazy">
+                    </div>
+                    <div class="category-info">
+                        <h3>Timepieces</h3>
+                        <span class="cta-text">Shop Now <i data-lucide="arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products section-padding bg-light" id="new-arrivals">
+        <div class="container">
+            <div class="section-header flex-between reveal">
+                <div>
+                    <h2 class="section-title">Signature Pieces</h2>
+                    <p class="section-subtitle">Exquisite craftsmanship for everyday elegance.</p>
+                </div>
+                <a href="#" class="view-all-link">View All <i data-lucide="arrow-right" class="icon-sm"></i></a>
+            </div>
+
+            <div class="product-slider">
+                <!-- Product 1 -->
+                <div class="product-card reveal">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?q=80&w=1915&auto=format&fit=crop"
+                            alt="Aura Diamond Necklace" class="product-image">
+                        <div class="product-badges">
+                            <span class="badge badge-dark">New</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <span class="rating-count">(24)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">Aura Diamond Necklace</a></h3>
+                        <p class="product-price">$1,250</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal delay-1">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1590736969955-71cc94801759?q=80&w=1964&auto=format&fit=crop"
+                            alt="Classic Leather Tote" class="product-image">
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star"></i>
+                            <span class="rating-count">(18)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">Classic Leather Tote</a></h3>
+                        <p class="product-price">$890</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal delay-2">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1999&auto=format&fit=crop"
+                            alt="Chronograph Watch" class="product-image">
+                        <div class="product-badges">
+                            <span class="badge badge-gold">Bestseller</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <span class="rating-count">(56)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">Onyx Chronograph Watch</a></h3>
+                        <p class="product-price">$2,400</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal delay-3">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1608042314453-ae338d80c427?q=80&w=2010&auto=format&fit=crop"
+                            alt="Silk Scarf" class="product-image">
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <span class="rating-count">(9)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">Midnight Silk Scarf</a></h3>
+                        <p class="product-price">$245</p>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card reveal delay-4">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=1936&auto=format&fit=crop"
+                            alt="Cashmere Coat" class="product-image">
+                        <div class="product-badges">
+                            <span class="badge badge-dark">Limited</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star"></i>
+                            <span class="rating-count">(12)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">Cashmere Blend Coat</a></h3>
+                        <p class="product-price">$1,850</p>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card reveal delay-5">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1627384113743-6bd5a479fffd?q=80&w=2070&auto=format&fit=crop"
+                            alt="Leather Belt" class="product-image">
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <span class="rating-count">(34)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">Signature Leather Belt</a></h3>
+                        <p class="product-price">$320</p>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card reveal delay-6">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=1887&auto=format&fit=crop"
+                            alt="Gold Earrings" class="product-image">
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <span class="rating-count">(41)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">18k Gold Hoop Earrings</a></h3>
+                        <p class="product-price">$980</p>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card reveal delay-7">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=1780&auto=format&fit=crop"
+                            alt="Aviator Sunglasses" class="product-image">
+                        <div class="product-badges">
+                            <span class="badge badge-dark">New</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" aria-label="Add to Wishlist"><i data-lucide="heart"></i></button>
+                            <button class="btn btn-primary btn-block">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="product-rating">
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star filled"></i>
+                            <i data-lucide="star" class="star"></i>
+                            <span class="rating-count">(28)</span>
+                        </div>
+                        <h3 class="product-title"><a href="#">Classic Aviator Sunglasses</a></h3>
+                        <p class="product-price">$450</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Heritage Section -->
+    <section class="heritage section-padding" id="about">
+        <div class="container">
+            <div class="heritage-split">
+                <div class="heritage-image reveal">
+                    <img src="https://images.unsplash.com/photo-1534011546717-407bced4d25c?q=80&w=2070&auto=format&fit=crop"
+                        alt="Craftsmanship">
+                </div>
+                <div class="heritage-content reveal delay-1">
+                    <span class="subtitle">Our Heritage</span>
+                    <h2 class="title">Crafted with Uncompromising Passion.</h2>
+                    <p class="text">Since 1924, AURA has been synonymous with exceptional quality and timeless design.
+                        Every piece in our collection is meticulously crafted by master artisans who have dedicated
+                        their lives to the pursuit of perfection.</p>
+                    <p class="text">We source only the finest materials from around the globe, ensuring that each
+                        creation not only embodies luxury but stands the test of time.</p>
+                    <a href="#" class="btn btn-outline-dark mt-4">Discover Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding bg-dark text-white">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <i data-lucide="quote" class="quote-icon mb-4"></i>
+                <h2 class="section-title">Whispers of Elegance</h2>
+            </div>
+
+            <div class="testimonial-slider reveal delay-1">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The attention to detail is simply unparalleled. Wearing an AURA piece
+                        makes me feel confident, sophisticated, and utterly timeless."</p>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Eleanor R.</h4>
+                            <span>Paris, France</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2 class="footer-logo">AURA</h2>
+                    <p class="footer-desc">Redefining modern luxury through timeless design and unparalleled
+                        craftsmanship.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" aria-label="Pinterest"><i data-lucide="camera"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h3>Discover</h3>
+                        <ul>
+                            <li><a href="#">New Arrivals</a></li>
+                            <li><a href="#">Best Sellers</a></li>
+                            <li><a href="#">Fine Jewelry</a></li>
+                            <li><a href="#">Leather Goods</a></li>
+                            <li><a href="#">Timepieces</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group">
+                        <h3>Client Services</h3>
+                        <ul>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Shipping & Returns</a></li>
+                            <li><a href="#">Track Order</a></li>
+                            <li><a href="#">Care Guide</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-group newsletter-group">
+                        <h3>The Inner Circle</h3>
+                        <p>Join our newsletter to receive exclusive updates, early access to new collections, and
+                            private event invitations.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" aria-label="Subscribe"><i data-lucide="arrow-right"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; <span id="year"></span> AURA Luxury Inc. All rights reserved.
+                </div>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons and Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
